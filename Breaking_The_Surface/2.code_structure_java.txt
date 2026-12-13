@@ -1,0 +1,53 @@
+What goes in a source file?
+
+A source code file (with the .java
+extension) typically holds one class
+definition. The class represents a
+piece of your program, although a
+very tiny application might need
+just a single class. The class must go
+within a pair of curly braces.
+
+What goes in a class?
+
+A class has one or more methods.
+In the Dog class, the bark method
+will hold instructions for how the
+Dog should bark. Your methods
+must be declared inside a class (in
+other words, within the curly braces
+of the class).
+
+What goes in a method?
+
+Within the curly braces of a
+method, write your instructions for
+how that method should be per-
+formed. Method code is basically a
+set of statements, and for now you
+can think of a method kind of like a
+function or procedure.
+
+In a source file, put a class.
+In a class, put methods.
+In a method, put statements.
+
+Anatomy of a class
+When the JVM starts running, it looks for the class you give it at the command
+line. Then it starts looking for a specially written method that looks exactly like:
+
+    public static void main (String[] args) {
+    // your code goes here
+    }
+
+Next,
+the JVM runs everything between the curly braces { } of your main
+method. Every Java application has to have at least one class, and at least one
+main method (not one main per class; just one main per application).
+
+In Java, everything goes in a class. You’ll type your source code file (with a .java
+extension), then compile it into a new class file (with a .class extension). When
+you run your program, you’re really running a class.
+Running a program means telling the Java Virtual Machine (JVM) to “Load the
+MyFirstApp class, then start executing its main() method. Keep running
+’til all the code in main is finished.”
