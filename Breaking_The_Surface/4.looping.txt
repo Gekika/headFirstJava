@@ -1,0 +1,30 @@
+Java has a lot of looping constructs: while, do-while, and for, being the oldest.
+
+Let’s start with
+
+while.
+
+The syntax (not to mention logic) is so simple you’re
+probably asleep already. As long as some condition is
+true, you do everything inside the loop block. The loop
+block is bounded by a pair of curly braces, so whatever
+you want to repeat needs to be inside that block.
+The key to a loop is the conditional test. In Java, a
+conditional test is an expression that results in a boolean
+value­—in other words, something that is either true
+or false
+
+You can do a simple boolean test by checking the value
+of a variable, using a comparison operator like:
+< (less than)
+> (greater than)
+== (equality) (yes, that’s two equals signs)
+
+sample of a while loop
+
+int x = 4; // assign 4 to x
+while (x > 3) {
+// loop code will run because
+// x is greater than 3
+x = x - 1; // or we’d loop forever
+}
